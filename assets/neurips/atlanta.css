@@ -1364,3 +1364,13 @@ footer .wrap {
   line-height: 1.4;
   color: rgba(255, 255, 255, 0.65);
 }
+.info-card dd a {
+  color: #fff;
+  text-decoration-color: var(--gold);
+}
+.info-card dd a.poster {
+  font-weight: 500;
+}
+.info-card dd span a {
+  color: var(--gold);
+}
