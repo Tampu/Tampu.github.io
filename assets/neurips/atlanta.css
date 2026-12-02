@@ -1331,3 +1331,36 @@ footer .wrap {
     opacity: 0.28;
   }
 }
+
+/* host portrait at the top of the details card */
+.info-card .host {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 4px 0 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+.info-card .host img {
+  width: 88px;
+  height: 88px;
+  flex: none;
+  border-radius: 50%;
+  object-fit: cover;
+  padding: 3px;
+  background: conic-gradient(from 200deg, var(--c1), var(--c2), var(--c4), var(--c6), var(--c1));
+}
+.info-card .host b {
+  display: block;
+  font-family: var(--serif);
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+.info-card .host span {
+  display: block;
+  margin-top: 4px;
+  font-size: 13.5px;
+  line-height: 1.4;
+  color: rgba(255, 255, 255, 0.65);
+}
