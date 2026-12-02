@@ -1016,3 +1016,21 @@ footer a {
     display: none;
   }
 }
+/* the CoRAL mark's dark branches need a light ground on the wine background */
+.hero-logos .coral,
+.brand-mark img {
+  background: #fff;
+  border-radius: 8px;
+  padding: 5px;
+}
+.hero-logos .coral {
+  height: 46px;
+  width: 46px;
+  box-sizing: border-box;
+}
+.brand-mark img {
+  border-radius: 6px;
+  padding: 3px;
+  width: 26px;
+  height: 26px;
+}
